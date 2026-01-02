@@ -1,0 +1,155 @@
+<html>
+<head>
+
+  <title>My Restaurant</title>
+
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav {
+      background-color: #333;
+      padding: 15px 0;
+    }
+
+    nav ul {
+      list-style-type: none;
+      display: flex;
+      justify-content: center;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li {
+      margin: 0 20px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-size: 18px;
+    }
+
+    nav ul li a:hover {
+      text-decoration: underline;
+    }
+
+    header {
+      text-align: center ;
+      margin-top: 50px;
+    }
+
+  </style>
+  <style>
+    
+ body {
+        font-family: Arial, sans-serif;
+        background: #f0f2f5;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+ }
+       
+
+        h1 {
+            text-align: center;
+            color: #e67e22;
+            margin-bottom: 40px;
+            font-size: 36px;
+        }
+
+        .category {
+            background-color: #fdf2e3;
+            border-left: 8px solid #e67e22;
+            margin-bottom: 30px;
+            padding: 15px 20px;
+            border-radius: 8px;
+            box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .category h2 {
+            color: #d35400;
+            margin-top: 0;
+            margin-bottom: 15px;
+            font-size: 28px;
+        }
+
+          .contact-box {
+        background: #fff;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+        width: 350px;
+        text-align: center;
+    }
+    .contact-box h2 {
+        margin-bottom: 20px;
+        color: #333;
+    }
+    .contact-box input,
+    .contact-box textarea {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 14px;
+    }
+    .contact-box textarea {
+        resize: none;
+    }
+    .contact-box .btn {
+        width: 48%;
+        padding: 10px;
+        margin: 5px 1%;
+        border: none;
+        border-radius: 8px;
+        font-size: 14px;
+        cursor: pointer;
+    }
+    .contact-box .send {
+        background: #007BFF;
+        color: white;
+    }
+    .contact-box .clear {
+        background: #f44336;
+        color: white;
+    }
+    .contact-box .btn:hover {
+        opacity: 0.9;
+    }
+ </style>
+        
+</head>
+<body>
+     <nav>
+    <ul>
+      <li><a  href="index.html">Home</a></li>
+      <li><a href="aboutus.html">About us</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="foodgallery.html">Food Gallery</a></li>
+      <li><a href="contactme.html">Contact</a></li>
+    </ul>
+  </nav>
+
+<center><div class="contact-box">
+    <h2>Contact Me</h2>
+    <form action="mailto:youremail@example.com" method="post" enctype="text/plain">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <input type="text" name="subject" placeholder="Subject" required>
+        <textarea name="message" rows="5" placeholder="Write your message..." required></textarea>
+        <br>
+        <input type="submit" value="Send" class="btn send">
+        <input type="reset" value="Clear" class="btn clear">
+    </form>
+</div></center>
+
+
+</body>
+</html>
